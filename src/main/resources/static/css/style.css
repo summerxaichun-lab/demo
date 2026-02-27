@@ -1,0 +1,62 @@
+body {
+    margin: 0;
+    font-family: "Comic Sans MS", "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(135deg, #fff6d6, #d6f3ff);
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    background: #ffffffcc;
+    border-radius: 20px;
+    padding: 24px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    text-align: center;
+    color: #ff6f61;
+}
+
+.tip,
+.footer {
+    text-align: center;
+    font-size: 18px;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 14px;
+    margin-top: 20px;
+}
+
+.word-card {
+    background: #fff;
+    border: 2px solid #ffe082;
+    border-radius: 16px;
+    padding: 12px;
+    text-align: center;
+}
+
+.emoji {
+    font-size: 40px;
+}
+
+.english {
+    font-size: 26px;
+    color: #1976d2;
+    font-weight: bold;
+}
+
+.pronunciation {
+    color: #607d8b;
+    font-size: 14px;
+}
+
+.chinese {
+    margin-top: 6px;
+    font-size: 20px;
+    color: #43a047;
+}
