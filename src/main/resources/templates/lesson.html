@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kids English</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}" href="/css/style.css">
+</head>
+<body>
+<div class="container">
+    <h1 th:text="${title}">6岁小朋友英语启蒙课</h1>
+    <p class="tip" th:text="${tip}">每天学习 5 个单词，跟着读三遍！</p>
+
+    <div class="card-grid">
+        <div class="word-card" th:each="word : ${words}">
+            <div class="emoji" th:text="${word.emoji}">🍎</div>
+            <div class="english" th:text="${word.english}">apple</div>
+            <div class="pronunciation" th:text="${word.pronunciation}">[ˈæpəl]</div>
+            <div class="chinese" th:text="${word.chinese}">苹果</div>
+        </div>
+    </div>
+
+    <p class="footer">小练习：请你说出最喜欢的两个单词～</p>
+</div>
+</body>
+</html>
